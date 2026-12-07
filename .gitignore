@@ -1,0 +1,13 @@
+# Environnement virtuel Python
+.venv/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Configuration locale et secrets
+.env
+.env.*
+
+# Configuration VS Code (facultatif)
+.vscode/
